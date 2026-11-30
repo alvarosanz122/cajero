@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+.pantalla {
+    border: 4px solid black;
+    height: 300px;
+    width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    ;
+    background-color: black;
+}
+
+.cajero {
+
+    border: 2px solid black;
+    height: 800px;
+    width: 700px;
+    margin: auto;
+    background-color: rgb(235, 231, 231);
+    border-radius: 10px;
+
+}
+
+.funciones {
+
+    border: 2px solid black;
+    height: 250px;
+    width: 600px;
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.button1 {
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    text-align: center;
+    color: black;
+    background-color: rgb(199, 186, 186);
+    margin-top: 50px;
+    margin-left: 40px;
+    cursor: pointer;
+}
+
+.button2 {
+    height: 50px;
+    width: 120px;
+    border-radius: 10px;
+    text-align: center;
+    color: black;
+    background-color: rgb(199, 186, 186);
+    margin-top: 10px;
+    margin-left: 60px;
+    cursor: pointer;
+}
+
+.button3 {
+    height: 50px;
+    width: 520px;
+    border-radius: 10px;
+    text-align: center;
+    color: black;
+    background-color: rgb(199, 186, 186);
+    margin-top: 10px;
+    margin-left: 35px;
+    cursor: pointer;
+}
+
+.button4 {
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    background-color: rgb(0, 87, 236);
+    margin-top: 10px;
+    margin-left: 40px;
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: aliceblue;
+}

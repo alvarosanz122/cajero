@@ -1,0 +1,16 @@
+
+creación de un teclado bancario:
+
+1.-Ingresar usuario
+|
+|------>prompt===>pedir la clave
+
+2.-Consultar saldo del usuario(consulta)
+
+
+
+
+2.-Mostrar en pantalla el saldo disponible
+3.-Retirar y mostrar saldo actual
+4.-Deposita y mostrar saldo actual
+5.-Imprimir saldo
